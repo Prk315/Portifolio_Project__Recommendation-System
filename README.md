@@ -1,6 +1,6 @@
-# Advanced Recommendation Engine
+# Recommendation Engine
 
-A comprehensive recommendation system implementing multiple state-of-the-art algorithms with proper evaluation metrics. This project demonstrates understanding of ranking systems, collaborative filtering, matrix factorization, implicit feedback handling, and production deployment.
+A recommendation system implementing multiple algorithms with proper evaluation metrics. Includes collaborative filtering, matrix factorization, neural networks, and hybrid approaches for movie recommendations.
 
 ## Features
 
@@ -284,29 +284,6 @@ results = evaluator.ab_test_comparison(
 print(f"P-value (NDCG): {results['p_values']['ndcg']}")
 ```
 
-## Contributing
-
-This is a portfolio project demonstrating advanced recommendation system capabilities.
-
 ## License
 
 MIT License
-
-## Author
-
-Built to demonstrate expertise in:
-- Recommendation systems architecture
-- Ranking metrics and evaluation
-- Production ML deployment
-- Understanding beyond simple classification
-
-## Key Signals Demonstrated
-
-- **Ranking Systems**: Deep understanding of ranking metrics (MAP@K, NDCG)
-- **Implicit Feedback**: Proper handling of binary interactions
-- **Cold Start**: Multiple strategies for new users/items
-- **Hybrid Models**: Combining algorithms for better performance
-- **Production Ready**: API deployment, model serving, monitoring
-- **Proper Evaluation**: Temporal splits, online simulation, A/B testing
-
-This project shows capability to build production-grade recommendation systems, not just train models.

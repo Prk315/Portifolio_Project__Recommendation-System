@@ -3,8 +3,8 @@ from setuptools import setup, find_packages
 setup(
     name="recommendation-engine",
     version="1.0.0",
-    description="Advanced Recommendation Engine with Multiple Algorithms and Evaluation Metrics",
-    author="Your Name",
+    description="Recommendation engine with collaborative filtering and matrix factorization",
+    author="Bastian Thomsen",
     packages=find_packages(where="src"),
     package_dir={"": "src"},
     python_requires=">=3.8",
