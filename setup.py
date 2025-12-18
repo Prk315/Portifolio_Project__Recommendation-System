@@ -19,5 +19,24 @@ setup(
         "torch>=2.0.0",
         "fastapi>=0.104.0",
         "uvicorn>=0.24.0",
+        "pydantic>=2.5.0",
+        "tqdm>=4.65.0",
+        "requests>=2.31.0",
     ],
+    extras_require={
+        "test": [
+            "pytest>=7.4.0",
+            "pytest-cov>=4.1.0",
+            "pytest-mock>=3.11.1",
+        ],
+        "dev": [
+            "pytest>=7.4.0",
+            "pytest-cov>=4.1.0",
+            "pytest-mock>=3.11.1",
+            "jupyter>=1.0.0",
+            "notebook>=7.0.0",
+            "matplotlib>=3.7.0",
+            "seaborn>=0.12.0",
+        ],
+    },
 )
